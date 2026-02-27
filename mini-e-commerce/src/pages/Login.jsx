@@ -36,7 +36,6 @@ const Login = () => {
             <label>Email Address</label>
             <input 
               type="email" 
-              required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="test@example.com"
@@ -46,7 +45,6 @@ const Login = () => {
             <label>Password</label>
             <input 
               type="password" 
-              required
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"
